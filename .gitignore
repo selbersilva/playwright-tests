@@ -1,0 +1,14 @@
+# Node
+node_modules/
+*.log
+
+# Playwright outputs
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Sistema / ambiente
+.DS_Store
+Thumbs.db
+.env
